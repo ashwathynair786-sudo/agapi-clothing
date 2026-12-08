@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agapi Brand Guidelines</title>
-<meta name="claude:search" content="Brand guidelines for Agapi clothing, refreshed with a new mulberry, brass and porcelain palette and a Cormorant Garamond plus Jost type system. Covers logo lockups, clear space, minimum sizes, colour values, type scale, do and don't rules, and product applications such as hang tags, woven labels, totes and shopfront signage. Reads like a printed brand book.">
+<meta name="claude:search" content="Brand guidelines for Agapi clothing, refreshed with a new mulberry, brass and porcelain palette and a Bodoni Moda plus Manrope type system. Covers logo lockups, clear space, minimum sizes, colour values, type scale, do and don't rules, and product applications such as hang tags, woven labels, totes and shopfront signage. Reads like a printed brand book.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a quiet, couture brand book; confident, few words, lots of air.
    IDEA: the printed brand book a tailor's atelier keeps on the cutting table.
    PICTURE: the Agapi mark, large, brass on mulberry silk; real product mock-ups later.
-   COLOUR and TYPE: mulberry dominant, porcelain ground, brass accent, rose support; Cormorant Garamond + Jost.
+   COLOUR and TYPE: mulberry dominant, porcelain ground, brass accent, rose support; Bodoni Moda + Manrope.
    LAYOUT: full-bleed chapters, 1240px content, specimen grids that stack under 600px. */
 :root{color-scheme:light dark;
 --mul:#4A1530;--plum:#7A3A57;--brass:#B48A4E;--rose:#E7C4BE;--por:#FAF6F2;--kohl:#1B1419;
@@ -20,8 +20,8 @@
 --card:light-dark(#FFFFFF,#251C22);--line:light-dark(#E6DAD3,#3A2D35)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
 h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:26px;margin-bottom:6px}
 p{max-width:66ch;margin:0 0 12px}
 .band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
@@ -37,7 +37,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 /* cover */
 .cover{background:var(--mul);color:var(--por);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(86vh,760px)}
 .cover .mk{color:var(--brass);width:100%;max-width:520px;justify-self:center;filter:drop-shadow(0 18px 30px rgba(0,0,0,.25))}
-.cover h1{font-size:clamp(48px,7vw,92px);font-weight:500}
+.cover h1{font-size:clamp(40px,4.6vw,64px);font-weight:400;margin-bottom:8px}
 .cover h1 i{color:var(--rose)}
 .cover p{color:#E9D9DF;font-size:17px}
 .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-size:14px;color:#D7C2CB}
@@ -72,7 +72,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .dont .tile::after{content:"";position:absolute;inset:auto 12px 12px auto;width:22px;height:22px;border-radius:50%;background:#B3261E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7 7l8 8M15 7l-8 8' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E")}
 /* colour */
 .sw{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
-.sw .chip{height:180px;padding:18px;display:flex;align-items:flex-end;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1}
+.sw .chip{height:180px;padding:18px;display:flex;align-items:flex-end;font-family:"Bodoni Moda",serif;font-size:30px;line-height:1}
 .sw dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0;padding:16px 18px;font-size:14px}
 .sw dt{color:var(--soft)}.sw dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
 .sw .role{padding:0 18px 16px;font-size:14px;color:var(--soft)}
@@ -92,12 +92,13 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .fam>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px)}
 .fam .big{font-size:clamp(64px,9vw,120px);line-height:1;margin:6px 0 10px}
 .fam .abc{font-size:20px;letter-spacing:.02em;word-break:break-all;color:var(--soft)}
-.serif{font-family:"Cormorant Garamond",Garamond,serif}
+.serif{font-family:"Bodoni Moda",Didot,serif}
 @media(max-width:700px){.fam{grid-template-columns:1fr}}
 .scale{margin-top:28px;border-top:1px solid var(--line)}
 .scale>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
 .scale small{font-size:13px;color:var(--soft);line-height:1.4}
 @media(max-width:600px){.scale>div{grid-template-columns:1fr;gap:4px}}
+@media(max-width:600px){table{font-size:13px}table.stack,.stack tbody{display:block}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft)}}
 /* applications */
 .apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:32px}
 .app{border-radius:16px;overflow:hidden;min-height:300px;display:grid;place-items:center;position:relative;padding:24px}
@@ -131,7 +132,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 /* tokens */
 .code{position:relative;margin-top:24px}
 pre{background:var(--kohl);color:#EADDE3;padding:22px;border-radius:14px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
-button{font:500 14px Jost,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--brass);background:var(--brass);color:var(--kohl);cursor:pointer}
+button{font:500 14px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--brass);background:var(--brass);color:var(--kohl);cursor:pointer}
 button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
 .code button{position:absolute;top:10px;right:10px}
 ul.rules{padding-left:20px;margin:12px 0 0}ul.rules li{margin-bottom:6px}
@@ -171,7 +172,7 @@ footer svg{color:var(--brass);width:56px;margin-bottom:12px}
       <p>Space Grotesk, Tomato Grotesk, Corsa Grotesk</p></div>
     <div><span class="tag">Version 2</span><h3>Mulberry, brass and porcelain</h3>
       <div class="chips"><span style="background:#4A1530"></span><span style="background:#B48A4E"></span><span style="background:#E7C4BE"></span><span style="background:#FAF6F2"></span><span style="background:#1B1419"></span></div>
-      <p><span class="serif" style="font-size:20px">Cormorant Garamond</span> and Jost</p></div>
+      <p><span class="serif" style="font-size:20px">Bodoni Moda</span> and Manrope</p></div>
   </div>
   <p style="margin-top:20px"><b>Unchanged:</b> the mark, the wordmark, their proportions and the lockups. Always use the supplied vector files; never redraw or retype the logo.</p>
 </div></section>
@@ -246,30 +247,30 @@ footer svg{color:var(--brass);width:56px;margin-bottom:12px}
 
 <section class="band pagebreak" id="type" style="background:var(--card)"><div class="in">
   <h2>Typography</h2>
-  <p class="lede">A high-contrast Garamond for the voice of the brand, with its italic for moments of romance (Agapi means love). A geometric sans for clarity: prices, sizes, care labels, navigation. Both are free on Google Fonts, so every partner and printer can use them.</p>
+  <p class="lede">A Bodoni for the voice of the brand: the hairline-and-thick contrast of fashion mastheads, with its italic for moments of romance (Agapi means love). A calm modern sans for clarity: prices, sizes, care labels, navigation. Both are free on Google Fonts, so every partner and printer can use them.</p>
   <div class="fam">
     <div><span class="cap">Display and headlines</span>
       <div class="big serif">Aa <i style="color:var(--brass)">Aa</i></div>
-      <h3>Cormorant Garamond</h3>
+      <h3>Bodoni Moda</h3>
       <p class="abc serif">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890 &amp;!?</p>
-      <p style="font-size:14px;color:var(--soft)">Medium 500 for headlines, Italic 400 for accents. Never below 20 px; it is a display face.</p></div>
+      <p style="font-size:14px;color:var(--soft)">Regular 400 for large display, Medium 500 for headlines, Italic 400 for accents. Never below 18 px: the hairlines break up at small sizes and on thread.</p></div>
     <div><span class="cap">Text, interface and labels</span>
       <div class="big" style="font-weight:500">Aa <span style="font-weight:400;color:var(--brass)">Aa</span></div>
-      <h3>Jost</h3>
+      <h3>Manrope</h3>
       <p class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890 &amp;!?</p>
       <p style="font-size:14px;color:var(--soft)">Regular 400 for body, Medium 500 for labels and buttons, SemiBold 600 for prices.</p></div>
   </div>
   <div class="scale">
-    <div><small>Display<br>Cormorant 500 · 64/68</small><div class="serif" style="font-size:clamp(40px,6vw,64px);line-height:1.05">The festive edit</div></div>
-    <div><small>Headline<br>Cormorant 500 · 40/44</small><div class="serif" style="font-size:clamp(30px,4vw,40px);line-height:1.1">Sherwanis cut <i>for the occasion</i></div></div>
-    <div><small>Subhead<br>Jost 500 · 20/28</small><div style="font-size:20px;font-weight:500">Handwork in every panel</div></div>
-    <div><small>Body<br>Jost 400 · 16/26</small><div>Raw silk woven in Banaras, finished by hand with antique zari. Dry clean only.</div></div>
-    <div><small>Label and price<br>Jost 500/600 · 13–14</small><div style="font-size:14px;font-weight:500">Bandhgala · Size 40 · <span style="font-weight:600">₹ 24,500</span></div></div>
+    <div><small>Display<br>Bodoni Moda 400 · 64/68</small><div class="serif" style="font-size:clamp(40px,6vw,64px);line-height:1.05">The festive edit</div></div>
+    <div><small>Headline<br>Bodoni Moda 500 · 40/44</small><div class="serif" style="font-size:clamp(30px,4vw,40px);line-height:1.1">Sherwanis cut <i>for the occasion</i></div></div>
+    <div><small>Subhead<br>Manrope 500 · 20/28</small><div style="font-size:20px;font-weight:500">Handwork in every panel</div></div>
+    <div><small>Body<br>Manrope 400 · 16/26</small><div>Raw silk woven in Banaras, finished by hand with antique zari. Dry clean only.</div></div>
+    <div><small>Label and price<br>Manrope 500/600 · 13–14</small><div style="font-size:14px;font-weight:500">Bandhgala · Size 40 · <span style="font-weight:600">₹ 24,500</span></div></div>
   </div>
   <ul class="rules">
     <li>Sentence case everywhere. No all-caps headlines and no letter-spaced capitals; the wordmark is the only all-caps element.</li>
     <li>Left-align body text. Centre only short lines on tags, invitations and covers.</li>
-    <li>Fallbacks: Garamond, Georgia, serif and Helvetica Neue, Arial, sans-serif.</li>
+    <li>Fallbacks: Didot, Bodoni 72, Georgia, serif and Helvetica Neue, Arial, sans-serif.</li>
   </ul>
 </div></section>
 
@@ -294,15 +295,15 @@ footer svg{color:var(--brass);width:56px;margin-bottom:12px}
   <h2>Quick reference</h2>
   <p class="lede">Copy these into the website, email templates or a design tool.</p>
   <div class="code"><button type="button" id="copy">Copy</button><pre id="tok">/* Agapi brand tokens v2.0 */
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&amp;family=Jost:wght@400;500;600&amp;display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Manrope:wght@400;500;600&amp;display=swap");
 :root {
   --agapi-mulberry:  #4A1530; /* primary */
   --agapi-porcelain: #FAF6F2; /* ground */
   --agapi-brass:     #B48A4E; /* accent */
   --agapi-rose:      #E7C4BE; /* support */
   --agapi-kohl:      #1B1419; /* text */
-  --agapi-font-display: "Cormorant Garamond", Garamond, Georgia, serif;
-  --agapi-font-text:    "Jost", "Helvetica Neue", Arial, sans-serif;
+  --agapi-font-display: "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif;
+  --agapi-font-text:    "Manrope", "Helvetica Neue", Arial, sans-serif;
 }</pre></div>
 </div></section>
 
@@ -323,6 +324,7 @@ const S=[
 document.getElementById('swatches').innerHTML=S.map(s=>`<div class="sw"><div class="chip" style="background:${s.h};color:${s.ink}">${s.n}</div><div class="tints">${s.t.map(c=>`<span style="background:${c}" title="${c}"></span>`).join('')}</div><dl><dt>HEX</dt><dd>${s.h}</dd><dt>RGB</dt><dd>${s.rgb}</dd><dt>CMYK</dt><dd>${s.cmyk}</dd></dl><div class="role">${s.role}</div></div>`).join('');
 const P=[['Porcelain on Mulberry','#FAF6F2','#4A1530',13.55,'All text, logo'],['Kohl on Porcelain','#1B1419','#FAF6F2',16.83,'Body text'],['Mulberry on Porcelain','#4A1530','#FAF6F2',13.55,'Headlines, links, buttons'],['Mulberry on Rose','#4A1530','#E7C4BE',9.05,'Labels, panels'],['Rose on Mulberry','#E7C4BE','#4A1530',9.05,'Secondary text on dark'],['Brass on Kohl','#B48A4E','#1B1419',5.76,'Logo, prices, headings'],['Brass on Mulberry','#B48A4E','#4A1530',4.64,'Logo, headings, short text'],['Brass on Porcelain','#B48A4E','#FAF6F2',2.92,'Decoration only, never text']];
 document.getElementById('pairs').innerHTML=P.map(p=>{const c=p[3]>=4.5?'ok':p[3]>=3?'mid':'no';const v=p[3]>=4.5?'Pass':p[3]>=3?'Large only':'Fail';return `<tr><td>${p[0]}</td><td><span class="pill" style="color:${p[1]};background:${p[2]};border:1px solid rgba(0,0,0,.08)">Agapi Aa</span></td><td class="n"><span class="${c}">${p[3].toFixed(2)} · ${v}</span></td><td>${p[4]}</td></tr>`}).join('');
+for(const c of document.querySelectorAll('.stack td')){c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}
 const b=document.getElementById('copy');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('tok').textContent);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }

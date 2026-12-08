@@ -14,4 +14,4 @@
 | Rose Quartz | #E7C4BE | Support |
 | Kohl | #1B1419 | Text |
 
-Type: Cormorant Garamond (display) + Jost (text and UI), both on Google Fonts.
+Type: Bodoni Moda (display) + Manrope (text and UI), both on Google Fonts.
