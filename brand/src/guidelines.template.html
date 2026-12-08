@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agapi Brand Guidelines</title>
+<meta name="claude:search" content="Brand guidelines for Agapi clothing, refreshed with a new mulberry, brass and porcelain palette and a Cormorant Garamond plus Jost type system. Covers logo lockups, clear space, minimum sizes, colour values, type scale, do and don't rules, and product applications such as hang tags, woven labels, totes and shopfront signage. Reads like a printed brand book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet, couture brand book; confident, few words, lots of air.
+   IDEA: the printed brand book a tailor's atelier keeps on the cutting table.
+   PICTURE: the Agapi mark, large, brass on mulberry silk; real product mock-ups later.
+   COLOUR and TYPE: mulberry dominant, porcelain ground, brass accent, rose support; Cormorant Garamond + Jost.
+   LAYOUT: full-bleed chapters, 1240px content, specimen grids that stack under 600px. */
+:root{color-scheme:light dark;
+--mul:#4A1530;--plum:#7A3A57;--brass:#B48A4E;--rose:#E7C4BE;--por:#FAF6F2;--kohl:#1B1419;
+--bg:light-dark(#FAF6F2,#1B1419);--ink:light-dark(#1B1419,#F3ECE6);--soft:light-dark(#5E4F57,#C9B8BF);
+--card:light-dark(#FFFFFF,#251C22);--line:light-dark(#E6DAD3,#3A2D35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:26px;margin-bottom:6px}
+p{max-width:66ch;margin:0 0 12px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lede{font-size:17px;color:var(--soft);margin-top:14px}
+svg.logo{display:block;fill:currentColor}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:4px;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:10px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--line);outline:none}
+@media(max-width:900px){nav.scroll{position:static}}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* cover */
+.cover{background:var(--mul);color:var(--por);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(86vh,760px)}
+.cover .mk{color:var(--brass);width:100%;max-width:520px;justify-self:center;filter:drop-shadow(0 18px 30px rgba(0,0,0,.25))}
+.cover h1{font-size:clamp(48px,7vw,92px);font-weight:500}
+.cover h1 i{color:var(--rose)}
+.cover p{color:#E9D9DF;font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-size:14px;color:#D7C2CB}
+.meta b{display:block;color:var(--por);font-weight:500}
+@media(max-width:700px){.cover{grid-template-columns:1fr;min-height:0}.cover .mk{max-width:300px;order:-1}}
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.cmp>div{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+.cmp .tag{font-size:13px;color:var(--soft)}
+.chips{display:flex;gap:8px;margin:12px 0}.chips span{width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+@media(max-width:640px){.cmp{grid-template-columns:1fr}}
+/* logo */
+.grid{display:grid;gap:16px;margin-top:32px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g4,.g3,.g2{grid-template-columns:1fr}}
+.tile{border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;padding:12%;position:relative;border:1px solid var(--line)}
+.tile svg{max-height:100%;width:100%}
+.cap{font-size:14px;color:var(--soft);margin-top:8px}.cap b{color:var(--ink);font-weight:500;display:block}
+.t-por{background:var(--por);color:var(--mul)}.t-mul{background:var(--mul);color:var(--por)}.t-mb{background:var(--mul);color:var(--brass)}
+.t-kohl{background:var(--kohl);color:var(--brass)}.t-rose{background:var(--rose);color:var(--mul)}.t-wht{background:#fff;color:var(--kohl)}
+.cs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:32px}
+.cs .box{position:relative;outline:1.5px dashed var(--brass);outline-offset:0;padding:18%;color:var(--mul);background:repeating-linear-gradient(45deg,transparent 0 8px,color-mix(in srgb,var(--brass) 14%,transparent) 8px 9px)}
+.cs .box svg{background:var(--card)}
+:root[data-theme=dark] .cs .box{color:var(--rose)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .cs .box{color:var(--rose)}}
+.cs .x{position:absolute;font-size:13px;color:var(--brass);font-weight:600}
+@media(max-width:700px){.cs{grid-template-columns:1fr}}
+.min{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px;margin-top:8px}
+.min div{color:var(--ink);font-size:13px}.min svg{margin-bottom:6px}
+.dont .tile{background:var(--por);color:var(--mul)}
+.dont .tile::after{content:"";position:absolute;inset:auto 12px 12px auto;width:22px;height:22px;border-radius:50%;background:#B3261E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7 7l8 8M15 7l-8 8' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E")}
+/* colour */
+.sw{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw .chip{height:180px;padding:18px;display:flex;align-items:flex-end;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1}
+.sw dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0;padding:16px 18px;font-size:14px}
+.sw dt{color:var(--soft)}.sw dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sw .role{padding:0 18px 16px;font-size:14px;color:var(--soft)}
+.tints{display:flex;height:40px}.tints span{flex:1}
+.ratio{display:flex;height:72px;border-radius:12px;overflow:hidden;margin-top:20px;font-size:13px}
+.ratio span{display:flex;align-items:flex-end;padding:8px 10px;white-space:nowrap;overflow:hidden}
+table{border-collapse:collapse;width:100%;margin-top:20px;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-weight:500;color:var(--soft);font-size:14px}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;padding:6px 12px;border-radius:8px;font-weight:500;white-space:nowrap}
+.ok{color:#2F6B3F}.mid{color:#9A6A12}.no{color:#B3261E}
+:root[data-theme=dark] .ok{color:#8BC79A}:root[data-theme=dark] .mid{color:#E2B45C}:root[data-theme=dark] .no{color:#F08B83}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ok{color:#8BC79A}:root:not([data-theme=light]) .mid{color:#E2B45C}:root:not([data-theme=light]) .no{color:#F08B83}}
+/* type */
+.fam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:32px}
+.fam>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.fam .big{font-size:clamp(64px,9vw,120px);line-height:1;margin:6px 0 10px}
+.fam .abc{font-size:20px;letter-spacing:.02em;word-break:break-all;color:var(--soft)}
+.serif{font-family:"Cormorant Garamond",Garamond,serif}
+@media(max-width:700px){.fam{grid-template-columns:1fr}}
+.scale{margin-top:28px;border-top:1px solid var(--line)}
+.scale>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.scale small{font-size:13px;color:var(--soft);line-height:1.4}
+@media(max-width:600px){.scale>div{grid-template-columns:1fr;gap:4px}}
+/* applications */
+.apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:32px}
+.app{border-radius:16px;overflow:hidden;min-height:300px;display:grid;place-items:center;position:relative;padding:24px}
+.a1{grid-column:span 4;background:linear-gradient(180deg,#d9cfc6,#efe8e1);padding:0;align-content:start}
+.a2{grid-column:span 2;background:linear-gradient(160deg,#e9e1d8,#d6cbc0)}
+.a3{grid-column:span 3;background:linear-gradient(160deg,#f1ebe5,#ded3c9)}
+.a4{grid-column:span 3;background:linear-gradient(160deg,#5c2a40,#3a0f24)}
+.a5{grid-column:span 6;background:linear-gradient(180deg,#efe9e3,#e2d9d0);min-height:0}
+@media(max-width:800px){.apps{grid-template-columns:1fr}.a1,.a2,.a3,.a4,.a5{grid-column:auto}}
+.fascia{width:100%;background:var(--mul);color:var(--por);padding:28px 8%;box-shadow:0 10px 0 var(--brass) inset,0 -4px 0 #2b0b1b inset;display:grid;place-items:center}
+.fascia svg{width:min(360px,80%)}
+.store{width:100%;height:190px;background:linear-gradient(180deg,#f4efe9 0,#e6ddd3 100%);display:flex;justify-content:space-evenly;align-items:flex-end;padding:0 6%;border-top:10px solid #2b0b1b}
+.store i{display:block;width:13%;background:var(--mul);border-radius:40% 40% 4px 4px;opacity:.9}
+.store i:nth-child(2n){background:var(--brass);opacity:.75}
+.tagc{width:150px;height:240px;background:var(--mul);color:var(--brass);border-radius:6px;display:grid;justify-items:center;align-content:space-between;padding:20px 16px 18px;position:relative;box-shadow:12px 18px 30px rgba(40,10,25,.25);transform:rotate(-6deg)}
+.tagc::before{content:"";width:14px;height:14px;border-radius:50%;background:#e9e1d8;box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+.tagc svg{width:84px}.tagc small{font-size:11px;color:var(--rose);text-align:center;line-height:1.5}
+.label{width:220px;height:120px;background:var(--rose);color:var(--mul);border-radius:3px;display:grid;place-items:center;box-shadow:0 14px 26px rgba(60,30,30,.18);background-image:repeating-linear-gradient(90deg,rgba(74,21,48,.05) 0 1px,transparent 1px 3px)}
+.label svg{width:150px}
+.tote{width:200px;height:220px;background:var(--por);color:var(--mul);border-radius:4px 4px 10px 10px;display:grid;place-items:center;box-shadow:0 20px 30px rgba(0,0,0,.35);position:relative;margin-top:60px}
+.tote::before{content:"";position:absolute;top:-64px;left:50%;width:110px;height:80px;margin-left:-55px;border:10px solid var(--brass);border-bottom:0;border-radius:60px 60px 0 0}
+.tote svg{width:110px}
+.ig{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;width:100%}
+.post{width:260px;aspect-ratio:4/5;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 12px 24px rgba(40,10,25,.15)}
+.post h3{font-size:34px;font-weight:500}.post p{font-size:13px;margin:0}
+.p1{background:var(--mul);color:var(--por)}.p1 h3 i{color:var(--brass)}
+.p2{background:var(--por);color:var(--mul)}.p3{background:var(--rose);color:var(--mul)}
+.post svg{width:42px}
+.appcap{position:absolute;left:14px;bottom:12px;font-size:13px;color:#5E4F57;background:rgba(255,255,255,.75);padding:4px 10px;border-radius:999px}
+.a4 .appcap{color:#F3ECE6;background:rgba(0,0,0,.3)}
+/* tokens */
+.code{position:relative;margin-top:24px}
+pre{background:var(--kohl);color:#EADDE3;padding:22px;border-radius:14px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
+button{font:500 14px Jost,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--brass);background:var(--brass);color:var(--kohl);cursor:pointer}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.code button{position:absolute;top:10px;right:10px}
+ul.rules{padding-left:20px;margin:12px 0 0}ul.rules li{margin-bottom:6px}
+footer{background:var(--mul);color:#D7C2CB;font-size:14px}
+footer svg{color:var(--brass);width:56px;margin-bottom:12px}
+.pagebreak{break-before:page}
+@media print{nav{display:none}.band{padding:36px 40px}.grid>div,.sw,.cs,.app,.fam>div,.cmp>div,tr,.scale>div,.code{break-inside:avoid}.cover{min-height:0;padding-block:80px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="{{MARK_VB}}">{{MARK}}</symbol>
+  <symbol id="word" viewBox="{{WORD_VB}}">{{WORD}}</symbol>
+  <symbol id="stack" viewBox="{{STACK_VB}}">{{STACK}}</symbol>
+  <symbol id="horiz" viewBox="0 0 392 100"><use href="#mark" width="135.1" height="100"/><use href="#word" x="161" y="19" width="230.6" height="62"/></symbol>
+</svg>
+
+<header class="band cover">
+  <div>
+    <h1>Agapi<br><i>Brand guidelines</i></h1>
+    <p style="margin-top:20px">A refreshed identity for Agapi Clothing. The logo stays exactly as drawn. What changes is everything around it: a richer colour palette and a new pairing of typefaces built for fashion, print and screen.</p>
+    <div class="meta"><div><b>Edition</b>Version 2.0, 2027</div><div><b>Replaces</b>Agapi Brand Guidelines v1</div><div><b>Logo source</b>Agapi logo vector file</div></div>
+  </div>
+  <svg class="logo mk" viewBox="{{STACK_VB}}" role="img" aria-label="Agapi logo"><use href="#stack"/></svg>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#refresh">What changed</a><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Typography</a><a href="#applications">Applications</a><a href="#tokens">Quick reference</a>
+</nav>
+
+<section class="band" id="refresh"><div class="in">
+  <h2>What changed, and what didn't</h2>
+  <p class="lede">The forest green and gold of version 1 read as heritage. Version 2 moves to mulberry, porcelain and antique brass: warmer, more couture, and closer to the festive and occasion wear Agapi sells. The grotesk typefaces give way to a high-contrast serif for display and a clean geometric sans for everything else.</p>
+  <div class="cmp">
+    <div><span class="tag">Version 1</span><h3>Forest and gold</h3>
+      <div class="chips"><span style="background:#081a0e"></span><span style="background:#e4bf87"></span><span style="background:#f0dadd"></span></div>
+      <p>Space Grotesk, Tomato Grotesk, Corsa Grotesk</p></div>
+    <div><span class="tag">Version 2</span><h3>Mulberry, brass and porcelain</h3>
+      <div class="chips"><span style="background:#4A1530"></span><span style="background:#B48A4E"></span><span style="background:#E7C4BE"></span><span style="background:#FAF6F2"></span><span style="background:#1B1419"></span></div>
+      <p><span class="serif" style="font-size:20px">Cormorant Garamond</span> and Jost</p></div>
+  </div>
+  <p style="margin-top:20px"><b>Unchanged:</b> the mark, the wordmark, their proportions and the lockups. Always use the supplied vector files; never redraw or retype the logo.</p>
+</div></section>
+
+<section class="band pagebreak" id="logo" style="background:var(--card)"><div class="in">
+  <h2>Logo</h2>
+  <p class="lede">Four approved versions. Use the stacked lockup by default; the horizontal lockup where height is tight; the mark alone once the name is already present, such as on labels, buttons and social avatars.</p>
+  <div class="grid g4">
+    <div><div class="tile t-por"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:60%"><use href="#stack"/></svg></div><div class="cap"><b>Primary, stacked</b>Default for everything</div></div>
+    <div><div class="tile t-por"><svg class="logo" viewBox="0 0 392 100"><use href="#horiz"/></svg></div><div class="cap"><b>Secondary, horizontal</b>Signage, headers, web</div></div>
+    <div><div class="tile t-por"><svg class="logo" viewBox="{{MARK_VB}}" style="max-width:62%"><use href="#mark"/></svg></div><div class="cap"><b>Mark</b>Labels, avatars, favicon</div></div>
+    <div><div class="tile t-por"><svg class="logo" viewBox="{{WORD_VB}}" style="max-width:80%"><use href="#word"/></svg></div><div class="cap"><b>Wordmark</b>Small text-only spaces</div></div>
+  </div>
+
+  <h3 style="margin-top:56px">Colour versions</h3>
+  <p>The logo is always one solid colour. Pick the version by its background.</p>
+  <div class="grid g3">
+    <div><div class="tile t-mb"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Brass on Mulberry</b>Signature: packaging, tags, hero</div></div>
+    <div><div class="tile t-mul"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Porcelain on Mulberry</b>Small sizes, screen</div></div>
+    <div><div class="tile t-por"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Mulberry on Porcelain</b>Light backgrounds, documents</div></div>
+    <div><div class="tile t-rose"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Mulberry on Rose</b>Woven labels, gift wrap</div></div>
+    <div><div class="tile t-kohl"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Brass on Kohl</b>Evening campaigns, foil</div></div>
+    <div><div class="tile t-wht"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:52%"><use href="#stack"/></svg></div><div class="cap"><b>Kohl on white</b>One-colour print, stamps, fax</div></div>
+  </div>
+
+  <div class="cs">
+    <div style="max-width:340px;justify-self:center;width:100%">
+      <div class="box"><span class="x" style="top:4px;left:50%;transform:translateX(-50%)">x</span><span class="x" style="left:6px;top:50%">x</span><svg class="logo" viewBox="{{STACK_VB}}"><use href="#stack"/></svg></div>
+    </div>
+    <div>
+      <h3>Clear space and minimum size</h3>
+      <p>Keep a margin of <b>x</b> on every side, where x is the height of the letter A in the wordmark. Nothing (text, edges, other logos, busy pattern) enters that space.</p>
+      <div class="min">
+        <div><svg class="logo" viewBox="{{STACK_VB}}" style="width:48px;color:var(--brass)"><use href="#stack"/></svg>Stacked<br>25 mm · 96 px</div>
+        <div><svg class="logo" viewBox="0 0 392 100" style="width:96px;color:var(--brass)"><use href="#horiz"/></svg>Horizontal<br>35 mm · 120 px</div>
+        <div><svg class="logo" viewBox="{{MARK_VB}}" style="width:24px;color:var(--brass)"><use href="#mark"/></svg>Mark<br>8 mm · 24 px</div>
+      </div>
+      <p style="margin-top:14px;font-size:14px;color:var(--soft)">Below 12 mm on woven labels, use the mark alone: fine curls fill in on thread.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:56px">Please don't</h3>
+  <div class="grid g4 dont">
+    <div><div class="tile"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:55%;transform:scaleX(1.45)"><use href="#stack"/></svg></div><div class="cap">Stretch or squash it</div></div>
+    <div><div class="tile"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;color:#2f7ad1"><use href="#stack"/></svg></div><div class="cap">Use colours outside the palette</div></div>
+    <div><div class="tile"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;transform:rotate(-18deg)"><use href="#stack"/></svg></div><div class="cap">Rotate or tilt it</div></div>
+    <div><div class="tile"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;filter:drop-shadow(5px 6px 2px rgba(0,0,0,.55))"><use href="#stack"/></svg></div><div class="cap">Add shadows, glows or outlines</div></div>
+    <div><div class="tile" style="background:var(--brass)"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;color:var(--rose)"><use href="#stack"/></svg></div><div class="cap">Place it on low-contrast colour</div></div>
+    <div><div class="tile"><div style="text-align:center"><svg class="logo" viewBox="{{MARK_VB}}" style="width:120px;margin:0 auto"><use href="#mark"/></svg><div class="serif" style="font-size:34px;margin-top:4px">Agapi</div></div></div><div class="cap">Retype the wordmark</div></div>
+    <div><div class="tile" style="background:linear-gradient(135deg,var(--mul),var(--brass))"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;color:var(--por)"><use href="#stack"/></svg></div><div class="cap">Set it on gradients</div></div>
+    <div><div class="tile"><svg class="logo" viewBox="{{STACK_VB}}" style="max-width:50%;opacity:.35"><use href="#stack"/></svg></div><div class="cap">Fade it below full opacity</div></div>
+  </div>
+</div></section>
+
+<section class="band pagebreak" id="colour"><div class="in">
+  <h2>Colour</h2>
+  <p class="lede">Mulberry leads, porcelain gives it room, brass is the jewellery. Rose softens, Kohl carries text. Print values are starting points: approve every new material against a physical proof.</p>
+  <div class="grid g3" id="swatches"></div>
+  <h3 style="margin-top:48px">Proportion</h3>
+  <p>Roughly how much of any layout each colour should cover.</p>
+  <div class="ratio" aria-label="Colour proportions">
+    <span style="flex:45;background:#FAF6F2;color:#4A1530;border:1px solid var(--line)">Porcelain 45%</span>
+    <span style="flex:30;background:#4A1530;color:#FAF6F2">Mulberry 30%</span>
+    <span style="flex:12;background:#E7C4BE;color:#4A1530">Rose 12%</span>
+    <span style="flex:8;background:#1B1419;color:#FAF6F2">Kohl 8%</span>
+    <span style="flex:5;background:#B48A4E;color:#1B1419">5%</span>
+  </div>
+  <h3 style="margin-top:48px">Accessible pairings</h3>
+  <p>Contrast ratios against WCAG 2.2. Body text needs 4.5 or higher; large headings and the logo need 3.</p>
+  <table class="stack"><thead><tr><th>Pairing</th><th>Sample</th><th>Ratio</th><th>Use for</th></tr></thead><tbody id="pairs"></tbody></table>
+</div></section>
+
+<section class="band pagebreak" id="type" style="background:var(--card)"><div class="in">
+  <h2>Typography</h2>
+  <p class="lede">A high-contrast Garamond for the voice of the brand, with its italic for moments of romance (Agapi means love). A geometric sans for clarity: prices, sizes, care labels, navigation. Both are free on Google Fonts, so every partner and printer can use them.</p>
+  <div class="fam">
+    <div><span class="cap">Display and headlines</span>
+      <div class="big serif">Aa <i style="color:var(--brass)">Aa</i></div>
+      <h3>Cormorant Garamond</h3>
+      <p class="abc serif">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890 &amp;!?</p>
+      <p style="font-size:14px;color:var(--soft)">Medium 500 for headlines, Italic 400 for accents. Never below 20 px; it is a display face.</p></div>
+    <div><span class="cap">Text, interface and labels</span>
+      <div class="big" style="font-weight:500">Aa <span style="font-weight:400;color:var(--brass)">Aa</span></div>
+      <h3>Jost</h3>
+      <p class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890 &amp;!?</p>
+      <p style="font-size:14px;color:var(--soft)">Regular 400 for body, Medium 500 for labels and buttons, SemiBold 600 for prices.</p></div>
+  </div>
+  <div class="scale">
+    <div><small>Display<br>Cormorant 500 · 64/68</small><div class="serif" style="font-size:clamp(40px,6vw,64px);line-height:1.05">The festive edit</div></div>
+    <div><small>Headline<br>Cormorant 500 · 40/44</small><div class="serif" style="font-size:clamp(30px,4vw,40px);line-height:1.1">Sherwanis cut <i>for the occasion</i></div></div>
+    <div><small>Subhead<br>Jost 500 · 20/28</small><div style="font-size:20px;font-weight:500">Handwork in every panel</div></div>
+    <div><small>Body<br>Jost 400 · 16/26</small><div>Raw silk woven in Banaras, finished by hand with antique zari. Dry clean only.</div></div>
+    <div><small>Label and price<br>Jost 500/600 · 13–14</small><div style="font-size:14px;font-weight:500">Bandhgala · Size 40 · <span style="font-weight:600">₹ 24,500</span></div></div>
+  </div>
+  <ul class="rules">
+    <li>Sentence case everywhere. No all-caps headlines and no letter-spaced capitals; the wordmark is the only all-caps element.</li>
+    <li>Left-align body text. Centre only short lines on tags, invitations and covers.</li>
+    <li>Fallbacks: Garamond, Georgia, serif and Helvetica Neue, Arial, sans-serif.</li>
+  </ul>
+</div></section>
+
+<section class="band pagebreak" id="applications"><div class="in">
+  <h2>Applications</h2>
+  <p class="lede">The palette at work on the pieces from version 1.</p>
+  <div class="apps">
+    <div class="app a1"><div class="fascia"><svg class="logo" viewBox="0 0 392 100"><use href="#horiz"/></svg></div><div class="store"><i style="height:62%"></i><i style="height:78%"></i><i style="height:70%"></i><i style="height:84%"></i><i style="height:66%"></i></div><span class="appcap">Shopfront fascia: porcelain on mulberry, brass trim</span></div>
+    <div class="app a2"><div class="tagc"><svg class="logo" viewBox="{{STACK_VB}}"><use href="#stack"/></svg><small>Agapi Clothing<br>Made with love</small></div><span class="appcap">Hang tag</span></div>
+    <div class="app a3"><div class="label"><svg class="logo" viewBox="0 0 392 100"><use href="#horiz"/></svg></div><span class="appcap">Woven neck label</span></div>
+    <div class="app a4"><div class="tote"><svg class="logo" viewBox="{{STACK_VB}}"><use href="#stack"/></svg></div><span class="appcap">Tote bag</span></div>
+    <div class="app a5"><div class="ig">
+      <div class="post p1"><svg class="logo" viewBox="{{MARK_VB}}" style="color:var(--brass)"><use href="#mark"/></svg><h3>The wedding <i>edit</i></h3><p>New arrivals in store this week</p></div>
+      <div class="post p2"><svg class="logo" viewBox="{{MARK_VB}}"><use href="#mark"/></svg><h3>Made to measure</h3><p>Book a fitting at the boutique</p></div>
+      <div class="post p3"><svg class="logo" viewBox="{{MARK_VB}}"><use href="#mark"/></svg><h3><i>With love,</i> Agapi</h3><p>Gift cards now available</p></div>
+    </div><span class="appcap">Instagram posts: one mood per post, mark top-left</span></div>
+  </div>
+  <p style="margin-top:14px;font-size:13px;color:var(--soft)">Mock-ups and headlines are illustrative samples.</p>
+</div></section>
+
+<section class="band" id="tokens" style="background:var(--card)"><div class="in">
+  <h2>Quick reference</h2>
+  <p class="lede">Copy these into the website, email templates or a design tool.</p>
+  <div class="code"><button type="button" id="copy">Copy</button><pre id="tok">/* Agapi brand tokens v2.0 */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&amp;family=Jost:wght@400;500;600&amp;display=swap");
+:root {
+  --agapi-mulberry:  #4A1530; /* primary */
+  --agapi-porcelain: #FAF6F2; /* ground */
+  --agapi-brass:     #B48A4E; /* accent */
+  --agapi-rose:      #E7C4BE; /* support */
+  --agapi-kohl:      #1B1419; /* text */
+  --agapi-font-display: "Cormorant Garamond", Garamond, Georgia, serif;
+  --agapi-font-text:    "Jost", "Helvetica Neue", Arial, sans-serif;
+}</pre></div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <svg class="logo" viewBox="{{MARK_VB}}"><use href="#mark"/></svg>
+  <p>Agapi Brand Guidelines · Version 2.0 · Logo files: agapi-lockup-stacked.svg, agapi-wordmark.svg, agapi-mark.svg, agapi-lockup-horizontal.svg</p>
+</div></footer>
+
+<script>
+{
+const S=[
+ {n:'Mulberry',h:'#4A1530',rgb:'74, 21, 48',cmyk:'35, 95, 45, 55',role:'Primary. Backgrounds, packaging, headlines.',ink:'#FAF6F2',t:['#4A1530','#6B2D4B','#8F5570','#B88A9F','#E3CDD7']},
+ {n:'Porcelain',h:'#FAF6F2',rgb:'250, 246, 242',cmyk:'0, 2, 4, 0',role:'Ground. Page and paper colour.',ink:'#4A1530',t:['#FAF6F2','#F3ECE5','#EAE0D6','#DCCFC2','#C9B9A9']},
+ {n:'Antique Brass',h:'#B48A4E',rgb:'180, 138, 78',cmyk:'25, 45, 80, 10',role:'Accent. Logo on dark, foil, trims. Never for small text on light.',ink:'#1B1419',t:['#8C6633','#B48A4E','#C8A673','#DCC49F','#EFE2CC']},
+ {n:'Rose Quartz',h:'#E7C4BE',rgb:'231, 196, 190',cmyk:'5, 25, 20, 0',role:'Support. Labels, wrap, soft panels.',ink:'#4A1530',t:['#C99A92','#DAB0A9','#E7C4BE','#F0D8D4','#F8ECEA']},
+ {n:'Kohl',h:'#1B1419',rgb:'27, 20, 25',cmyk:'60, 70, 60, 85',role:'Text. Body copy and evening campaigns.',ink:'#B48A4E',t:['#1B1419','#3A2F36','#5E4F57','#8A7C83','#BDB2B7']}
+];
+document.getElementById('swatches').innerHTML=S.map(s=>`<div class="sw"><div class="chip" style="background:${s.h};color:${s.ink}">${s.n}</div><div class="tints">${s.t.map(c=>`<span style="background:${c}" title="${c}"></span>`).join('')}</div><dl><dt>HEX</dt><dd>${s.h}</dd><dt>RGB</dt><dd>${s.rgb}</dd><dt>CMYK</dt><dd>${s.cmyk}</dd></dl><div class="role">${s.role}</div></div>`).join('');
+const P=[['Porcelain on Mulberry','#FAF6F2','#4A1530',13.55,'All text, logo'],['Kohl on Porcelain','#1B1419','#FAF6F2',16.83,'Body text'],['Mulberry on Porcelain','#4A1530','#FAF6F2',13.55,'Headlines, links, buttons'],['Mulberry on Rose','#4A1530','#E7C4BE',9.05,'Labels, panels'],['Rose on Mulberry','#E7C4BE','#4A1530',9.05,'Secondary text on dark'],['Brass on Kohl','#B48A4E','#1B1419',5.76,'Logo, prices, headings'],['Brass on Mulberry','#B48A4E','#4A1530',4.64,'Logo, headings, short text'],['Brass on Porcelain','#B48A4E','#FAF6F2',2.92,'Decoration only, never text']];
+document.getElementById('pairs').innerHTML=P.map(p=>{const c=p[3]>=4.5?'ok':p[3]>=3?'mid':'no';const v=p[3]>=4.5?'Pass':p[3]>=3?'Large only':'Fail';return `<tr><td>${p[0]}</td><td><span class="pill" style="color:${p[1]};background:${p[2]};border:1px solid rgba(0,0,0,.08)">Agapi Aa</span></td><td class="n"><span class="${c}">${p[3].toFixed(2)} · ${v}</span></td><td>${p[4]}</td></tr>`}).join('');
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('tok').textContent);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+</body>
+</html>
